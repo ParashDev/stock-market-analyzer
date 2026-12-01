@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-07-16",
-    "picks": [
-      {
-        "ticker": "ABT",
-        "price": 98.83
-      },
-      {
-        "ticker": "PODD",
-        "price": 164.43
-      },
-      {
-        "ticker": "CRM",
-        "price": 172.68
-      },
-      {
-        "ticker": "INTU",
-        "price": 294.79
-      },
-      {
-        "ticker": "WY",
-        "price": 24.45
-      },
-      {
-        "ticker": "TMUS",
-        "price": 192.85
-      },
-      {
-        "ticker": "FIS",
-        "price": 42.62
-      },
-      {
-        "ticker": "BR",
-        "price": 153.06
-      },
-      {
-        "ticker": "TYL",
-        "price": 316.23
-      },
-      {
-        "ticker": "TSCO",
-        "price": 31.01
-      }
-    ]
-  },
-  {
     "date": "2026-07-20",
     "picks": [
       {
@@ -4046,6 +4001,51 @@
       {
         "ticker": "TTWO",
         "price": 230.22
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "picks": [
+      {
+        "ticker": "BE",
+        "price": 192.42
+      },
+      {
+        "ticker": "WDC",
+        "price": 321.63
+      },
+      {
+        "ticker": "APH",
+        "price": 79.28
+      },
+      {
+        "ticker": "WY",
+        "price": 20.81
+      },
+      {
+        "ticker": "COHR",
+        "price": 242.64
+      },
+      {
+        "ticker": "KLAC",
+        "price": 145.97
+      },
+      {
+        "ticker": "GOOGL",
+        "price": 295.16
+      },
+      {
+        "ticker": "P",
+        "price": 106.15
+      },
+      {
+        "ticker": "STX",
+        "price": 563.59
+      },
+      {
+        "ticker": "GNRC",
+        "price": 219.48
       }
     ]
   }
