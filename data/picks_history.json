@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-07-22",
-    "picks": [
-      {
-        "ticker": "EXE",
-        "price": 91.44
-      },
-      {
-        "ticker": "PODD",
-        "price": 165.5
-      },
-      {
-        "ticker": "DVN",
-        "price": 44.96
-      },
-      {
-        "ticker": "T",
-        "price": 23.35
-      },
-      {
-        "ticker": "HII",
-        "price": 274.6
-      },
-      {
-        "ticker": "HPE",
-        "price": 48.34
-      },
-      {
-        "ticker": "VEEV",
-        "price": 188.22
-      },
-      {
-        "ticker": "FIS",
-        "price": 41.88
-      },
-      {
-        "ticker": "INTU",
-        "price": 289.8
-      },
-      {
-        "ticker": "LITE",
-        "price": 834.92
-      }
-    ]
-  },
-  {
     "date": "2026-07-23",
     "picks": [
       {
@@ -4046,6 +4001,51 @@
       {
         "ticker": "Q",
         "price": 119.78
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "picks": [
+      {
+        "ticker": "COHR",
+        "price": 260.64
+      },
+      {
+        "ticker": "NRG",
+        "price": 101.78
+      },
+      {
+        "ticker": "MPWR",
+        "price": 1371.6
+      },
+      {
+        "ticker": "AVGO",
+        "price": 340.36
+      },
+      {
+        "ticker": "TMUS",
+        "price": 173.62
+      },
+      {
+        "ticker": "P",
+        "price": 111.62
+      },
+      {
+        "ticker": "CIEN",
+        "price": 291.34
+      },
+      {
+        "ticker": "STX",
+        "price": 577.38
+      },
+      {
+        "ticker": "BG",
+        "price": 92.74
+      },
+      {
+        "ticker": "MRVL",
+        "price": 153.92
       }
     ]
   }
