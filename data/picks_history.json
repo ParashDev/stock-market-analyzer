@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-07-23",
-    "picks": [
-      {
-        "ticker": "NRG",
-        "price": 142.99
-      },
-      {
-        "ticker": "LITE",
-        "price": 833.64
-      },
-      {
-        "ticker": "MU",
-        "price": 990.21
-      },
-      {
-        "ticker": "VST",
-        "price": 168.98
-      },
-      {
-        "ticker": "CEG",
-        "price": 275.6
-      },
-      {
-        "ticker": "LHX",
-        "price": 299.67
-      },
-      {
-        "ticker": "DVN",
-        "price": 45.29
-      },
-      {
-        "ticker": "PCG",
-        "price": 17.54
-      },
-      {
-        "ticker": "EXE",
-        "price": 91.73
-      },
-      {
-        "ticker": "TSLA",
-        "price": 319.69
-      }
-    ]
-  },
-  {
     "date": "2026-07-27",
     "picks": [
       {
@@ -4046,6 +4001,51 @@
       {
         "ticker": "MRVL",
         "price": 153.92
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "picks": [
+      {
+        "ticker": "MPWR",
+        "price": 1352.68
+      },
+      {
+        "ticker": "COHR",
+        "price": 248.08
+      },
+      {
+        "ticker": "STX",
+        "price": 547.0
+      },
+      {
+        "ticker": "MU",
+        "price": 733.11
+      },
+      {
+        "ticker": "NRG",
+        "price": 99.56
+      },
+      {
+        "ticker": "CIEN",
+        "price": 278.25
+      },
+      {
+        "ticker": "P",
+        "price": 113.35
+      },
+      {
+        "ticker": "LITE",
+        "price": 582.83
+      },
+      {
+        "ticker": "MRVL",
+        "price": 152.72
+      },
+      {
+        "ticker": "BE",
+        "price": 214.98
       }
     ]
   }
