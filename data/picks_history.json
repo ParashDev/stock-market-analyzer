@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-07-27",
-    "picks": [
-      {
-        "ticker": "FIS",
-        "price": 42.79
-      },
-      {
-        "ticker": "UHS",
-        "price": 160.05
-      },
-      {
-        "ticker": "TRMB",
-        "price": 54.77
-      },
-      {
-        "ticker": "INTU",
-        "price": 304.86
-      },
-      {
-        "ticker": "BR",
-        "price": 152.57
-      },
-      {
-        "ticker": "PODD",
-        "price": 168.28
-      },
-      {
-        "ticker": "ADSK",
-        "price": 220.54
-      },
-      {
-        "ticker": "CTSH",
-        "price": 46.87
-      },
-      {
-        "ticker": "COIN",
-        "price": 164.4
-      },
-      {
-        "ticker": "CRM",
-        "price": 171.6
-      }
-    ]
-  },
-  {
     "date": "2026-07-28",
     "picks": [
       {
@@ -4046,6 +4001,51 @@
       {
         "ticker": "FIX",
         "price": 1183.17
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "picks": [
+      {
+        "ticker": "AXON",
+        "price": 397.42
+      },
+      {
+        "ticker": "DDOG",
+        "price": 188.88
+      },
+      {
+        "ticker": "SCHW",
+        "price": 94.17
+      },
+      {
+        "ticker": "CDNS",
+        "price": 307.0
+      },
+      {
+        "ticker": "ECHO",
+        "price": 94.93
+      },
+      {
+        "ticker": "HWM",
+        "price": 229.01
+      },
+      {
+        "ticker": "DASH",
+        "price": 174.04
+      },
+      {
+        "ticker": "NWSA",
+        "price": 27.06
+      },
+      {
+        "ticker": "META",
+        "price": 660.62
+      },
+      {
+        "ticker": "P",
+        "price": 112.43
       }
     ]
   }
