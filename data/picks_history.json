@@ -4009,43 +4009,43 @@
     "picks": [
       {
         "ticker": "MPWR",
-        "price": 1352.68
-      },
-      {
-        "ticker": "COHR",
-        "price": 248.08
-      },
-      {
-        "ticker": "STX",
-        "price": 547.0
-      },
-      {
-        "ticker": "MU",
-        "price": 733.11
+        "price": 1339.74
       },
       {
         "ticker": "NRG",
-        "price": 99.56
+        "price": 99.39
       },
       {
-        "ticker": "CIEN",
-        "price": 278.25
-      },
-      {
-        "ticker": "P",
-        "price": 113.35
-      },
-      {
-        "ticker": "LITE",
-        "price": 582.83
+        "ticker": "TER",
+        "price": 235.6
       },
       {
         "ticker": "MRVL",
-        "price": 152.72
+        "price": 151.91
       },
       {
-        "ticker": "BE",
-        "price": 214.98
+        "ticker": "LITE",
+        "price": 577.87
+      },
+      {
+        "ticker": "COHR",
+        "price": 244.3
+      },
+      {
+        "ticker": "DELL",
+        "price": 355.17
+      },
+      {
+        "ticker": "KLAC",
+        "price": 145.65
+      },
+      {
+        "ticker": "DDOG",
+        "price": 186.54
+      },
+      {
+        "ticker": "FIX",
+        "price": 1183.17
       }
     ]
   }
