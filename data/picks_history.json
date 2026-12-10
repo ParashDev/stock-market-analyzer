@@ -4024,16 +4024,20 @@
         "price": 307.0
       },
       {
+        "ticker": "DASH",
+        "price": 174.04
+      },
+      {
         "ticker": "ECHO",
         "price": 94.93
       },
       {
-        "ticker": "HWM",
-        "price": 229.01
+        "ticker": "PLTR",
+        "price": 184.42
       },
       {
-        "ticker": "DASH",
-        "price": 174.04
+        "ticker": "HWM",
+        "price": 229.01
       },
       {
         "ticker": "NWSA",
@@ -4042,10 +4046,6 @@
       {
         "ticker": "META",
         "price": 660.62
-      },
-      {
-        "ticker": "P",
-        "price": 112.43
       }
     ]
   }
