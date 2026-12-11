@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-07-28",
-    "picks": [
-      {
-        "ticker": "TYL",
-        "price": 329.13
-      },
-      {
-        "ticker": "CPRT",
-        "price": 30.72
-      },
-      {
-        "ticker": "INTU",
-        "price": 314.82
-      },
-      {
-        "ticker": "ADSK",
-        "price": 235.67
-      },
-      {
-        "ticker": "BR",
-        "price": 158.41
-      },
-      {
-        "ticker": "TRMB",
-        "price": 57.62
-      },
-      {
-        "ticker": "CRM",
-        "price": 179.77
-      },
-      {
-        "ticker": "PTC",
-        "price": 128.64
-      },
-      {
-        "ticker": "LDOS",
-        "price": 117.31
-      },
-      {
-        "ticker": "FIS",
-        "price": 44.15
-      }
-    ]
-  },
-  {
     "date": "2026-07-29",
     "picks": [
       {
@@ -4046,6 +4001,51 @@
       {
         "ticker": "META",
         "price": 660.62
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "picks": [
+      {
+        "ticker": "AXON",
+        "price": 385.31
+      },
+      {
+        "ticker": "AKAM",
+        "price": 107.94
+      },
+      {
+        "ticker": "META",
+        "price": 649.34
+      },
+      {
+        "ticker": "CPRT",
+        "price": 31.95
+      },
+      {
+        "ticker": "SKYD",
+        "price": 6.93
+      },
+      {
+        "ticker": "BAC",
+        "price": 45.32
+      },
+      {
+        "ticker": "WYNN",
+        "price": 83.46
+      },
+      {
+        "ticker": "SNPS",
+        "price": 442.37
+      },
+      {
+        "ticker": "FIS",
+        "price": 23.32
+      },
+      {
+        "ticker": "NRG",
+        "price": 98.23
       }
     ]
   }
