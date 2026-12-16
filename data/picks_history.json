@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-07-31",
-    "picks": [
-      {
-        "ticker": "ADSK",
-        "price": 233.2
-      },
-      {
-        "ticker": "CRM",
-        "price": 181.4
-      },
-      {
-        "ticker": "CHTR",
-        "price": 141.25
-      },
-      {
-        "ticker": "INTU",
-        "price": 315.29
-      },
-      {
-        "ticker": "HPE",
-        "price": 48.15
-      },
-      {
-        "ticker": "TRMB",
-        "price": 56.8
-      },
-      {
-        "ticker": "PTC",
-        "price": 136.71
-      },
-      {
-        "ticker": "MPWR",
-        "price": 1465.3
-      },
-      {
-        "ticker": "AMZN",
-        "price": 268.0
-      },
-      {
-        "ticker": "NOW",
-        "price": 111.48
-      }
-    ]
-  },
-  {
     "date": "2026-08-03",
     "picks": [
       {
@@ -4046,6 +4001,51 @@
       {
         "ticker": "META",
         "price": 659.14
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "picks": [
+      {
+        "ticker": "JBL",
+        "price": 286.18
+      },
+      {
+        "ticker": "CIEN",
+        "price": 279.93
+      },
+      {
+        "ticker": "MU",
+        "price": 806.95
+      },
+      {
+        "ticker": "LITE",
+        "price": 635.48
+      },
+      {
+        "ticker": "P",
+        "price": 121.69
+      },
+      {
+        "ticker": "WDC",
+        "price": 347.63
+      },
+      {
+        "ticker": "AVGO",
+        "price": 363.86
+      },
+      {
+        "ticker": "MPWR",
+        "price": 1395.9
+      },
+      {
+        "ticker": "COHR",
+        "price": 259.74
+      },
+      {
+        "ticker": "AXON",
+        "price": 392.82
       }
     ]
   }
