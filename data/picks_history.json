@@ -4012,6 +4012,10 @@
         "price": 453.55
       },
       {
+        "ticker": "WDC",
+        "price": 315.35
+      },
+      {
         "ticker": "COHR",
         "price": 252.12
       },
@@ -4024,28 +4028,24 @@
         "price": 348.12
       },
       {
-        "ticker": "WDC",
-        "price": 315.35
+        "ticker": "UAL",
+        "price": 108.84
+      },
+      {
+        "ticker": "NRG",
+        "price": 99.85
       },
       {
         "ticker": "PCG",
         "price": 14.43
       },
       {
-        "ticker": "UAL",
-        "price": 108.84
+        "ticker": "BA",
+        "price": 151.17
       },
       {
         "ticker": "META",
         "price": 659.14
-      },
-      {
-        "ticker": "IVZ",
-        "price": 26.65
-      },
-      {
-        "ticker": "BA",
-        "price": 151.17
       }
     ]
   }
