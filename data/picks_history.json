@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-08-03",
-    "picks": [
-      {
-        "ticker": "INTU",
-        "price": 320.93
-      },
-      {
-        "ticker": "ADSK",
-        "price": 237.51
-      },
-      {
-        "ticker": "CRM",
-        "price": 188.64
-      },
-      {
-        "ticker": "LITE",
-        "price": 740.0
-      },
-      {
-        "ticker": "UAL",
-        "price": 129.97
-      },
-      {
-        "ticker": "BSX",
-        "price": 48.05
-      },
-      {
-        "ticker": "CHTR",
-        "price": 145.93
-      },
-      {
-        "ticker": "PTC",
-        "price": 141.77
-      },
-      {
-        "ticker": "DVN",
-        "price": 44.37
-      },
-      {
-        "ticker": "TRMB",
-        "price": 57.59
-      }
-    ]
-  },
-  {
     "date": "2026-08-04",
     "picks": [
       {
@@ -4046,6 +4001,51 @@
       {
         "ticker": "AXON",
         "price": 392.82
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "picks": [
+      {
+        "ticker": "ORCL",
+        "price": 119.27
+      },
+      {
+        "ticker": "BE",
+        "price": 213.87
+      },
+      {
+        "ticker": "AVGO",
+        "price": 382.14
+      },
+      {
+        "ticker": "STX",
+        "price": 618.22
+      },
+      {
+        "ticker": "WDC",
+        "price": 376.22
+      },
+      {
+        "ticker": "JBL",
+        "price": 305.72
+      },
+      {
+        "ticker": "VRT",
+        "price": 191.52
+      },
+      {
+        "ticker": "FIX",
+        "price": 1212.3
+      },
+      {
+        "ticker": "COHR",
+        "price": 283.16
+      },
+      {
+        "ticker": "CIEN",
+        "price": 293.28
       }
     ]
   }
