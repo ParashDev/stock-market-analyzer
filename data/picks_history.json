@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-08-05",
-    "picks": [
-      {
-        "ticker": "NVDA",
-        "price": 220.48
-      },
-      {
-        "ticker": "SNDK",
-        "price": 1428.81
-      },
-      {
-        "ticker": "GNRC",
-        "price": 225.01
-      },
-      {
-        "ticker": "CIEN",
-        "price": 422.42
-      },
-      {
-        "ticker": "MU",
-        "price": 916.83
-      },
-      {
-        "ticker": "ORCL",
-        "price": 144.19
-      },
-      {
-        "ticker": "LITE",
-        "price": 868.91
-      },
-      {
-        "ticker": "CEG",
-        "price": 269.17
-      },
-      {
-        "ticker": "NEM",
-        "price": 104.0
-      },
-      {
-        "ticker": "WYNN",
-        "price": 108.59
-      }
-    ]
-  },
-  {
     "date": "2026-08-06",
     "picks": [
       {
@@ -4046,6 +4001,51 @@
       {
         "ticker": "GEV",
         "price": 820.31
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "picks": [
+      {
+        "ticker": "VST",
+        "price": 148.46
+      },
+      {
+        "ticker": "COHR",
+        "price": 283.43
+      },
+      {
+        "ticker": "HOOD",
+        "price": 75.28
+      },
+      {
+        "ticker": "DVN",
+        "price": 42.05
+      },
+      {
+        "ticker": "ECHO",
+        "price": 101.71
+      },
+      {
+        "ticker": "STX",
+        "price": 610.09
+      },
+      {
+        "ticker": "GOOGL",
+        "price": 290.15
+      },
+      {
+        "ticker": "MU",
+        "price": 792.46
+      },
+      {
+        "ticker": "ORCL",
+        "price": 120.83
+      },
+      {
+        "ticker": "WDC",
+        "price": 364.86
       }
     ]
   }
