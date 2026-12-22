@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-08-06",
-    "picks": [
-      {
-        "ticker": "LITE",
-        "price": 838.06
-      },
-      {
-        "ticker": "NVDA",
-        "price": 218.99
-      },
-      {
-        "ticker": "ZTS",
-        "price": 77.27
-      },
-      {
-        "ticker": "BR",
-        "price": 164.75
-      },
-      {
-        "ticker": "CRM",
-        "price": 186.77
-      },
-      {
-        "ticker": "INTU",
-        "price": 321.91
-      },
-      {
-        "ticker": "ADSK",
-        "price": 242.47
-      },
-      {
-        "ticker": "BSX",
-        "price": 49.3
-      },
-      {
-        "ticker": "ALB",
-        "price": 125.42
-      },
-      {
-        "ticker": "TRMB",
-        "price": 58.55
-      }
-    ]
-  },
-  {
     "date": "2026-08-07",
     "picks": [
       {
@@ -4046,6 +4001,51 @@
       {
         "ticker": "WDC",
         "price": 364.86
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "picks": [
+      {
+        "ticker": "MPWR",
+        "price": 1419.68
+      },
+      {
+        "ticker": "WDC",
+        "price": 348.8
+      },
+      {
+        "ticker": "FLEX",
+        "price": 84.11
+      },
+      {
+        "ticker": "AVGO",
+        "price": 387.61
+      },
+      {
+        "ticker": "DELL",
+        "price": 345.71
+      },
+      {
+        "ticker": "JBL",
+        "price": 299.13
+      },
+      {
+        "ticker": "AMD",
+        "price": 472.14
+      },
+      {
+        "ticker": "STX",
+        "price": 588.49
+      },
+      {
+        "ticker": "DDOG",
+        "price": 196.93
+      },
+      {
+        "ticker": "VST",
+        "price": 146.95
       }
     ]
   }
