@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-08-10",
-    "picks": [
-      {
-        "ticker": "UBER",
-        "price": 78.03
-      },
-      {
-        "ticker": "DVN",
-        "price": 45.36
-      },
-      {
-        "ticker": "INTU",
-        "price": 334.43
-      },
-      {
-        "ticker": "ORCL",
-        "price": 151.05
-      },
-      {
-        "ticker": "NVDA",
-        "price": 217.55
-      },
-      {
-        "ticker": "ALB",
-        "price": 131.21
-      },
-      {
-        "ticker": "EXE",
-        "price": 97.56
-      },
-      {
-        "ticker": "LITE",
-        "price": 813.51
-      },
-      {
-        "ticker": "TRMB",
-        "price": 58.44
-      },
-      {
-        "ticker": "MCHP",
-        "price": 81.39
-      }
-    ]
-  },
-  {
     "date": "2026-08-11",
     "picks": [
       {
@@ -4046,6 +4001,51 @@
       {
         "ticker": "COHR",
         "price": 254.62
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "picks": [
+      {
+        "ticker": "TPR",
+        "price": 129.9
+      },
+      {
+        "ticker": "BE",
+        "price": 212.47
+      },
+      {
+        "ticker": "SMCI",
+        "price": 27.68
+      },
+      {
+        "ticker": "DELL",
+        "price": 369.36
+      },
+      {
+        "ticker": "FLEX",
+        "price": 85.31
+      },
+      {
+        "ticker": "WDC",
+        "price": 359.77
+      },
+      {
+        "ticker": "TRMB",
+        "price": 58.29
+      },
+      {
+        "ticker": "VST",
+        "price": 148.84
+      },
+      {
+        "ticker": "ECHO",
+        "price": 102.89
+      },
+      {
+        "ticker": "HPE",
+        "price": 50.96
       }
     ]
   }
