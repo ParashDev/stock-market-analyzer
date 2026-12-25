@@ -4009,43 +4009,43 @@
     "picks": [
       {
         "ticker": "TPR",
-        "price": 129.9
+        "price": 129.87
+      },
+      {
+        "ticker": "DELL",
+        "price": 369.71
       },
       {
         "ticker": "BE",
-        "price": 212.47
+        "price": 212.42
       },
       {
         "ticker": "SMCI",
         "price": 27.68
       },
       {
-        "ticker": "DELL",
-        "price": 369.36
+        "ticker": "WDC",
+        "price": 359.77
       },
       {
         "ticker": "FLEX",
         "price": 85.31
       },
       {
-        "ticker": "WDC",
-        "price": 359.77
-      },
-      {
-        "ticker": "TRMB",
-        "price": 58.29
-      },
-      {
         "ticker": "VST",
-        "price": 148.84
+        "price": 148.74
+      },
+      {
+        "ticker": "LITE",
+        "price": 632.33
       },
       {
         "ticker": "ECHO",
         "price": 102.89
       },
       {
-        "ticker": "HPE",
-        "price": 50.96
+        "ticker": "JBL",
+        "price": 300.94
       }
     ]
   }
